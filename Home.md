@@ -2,11 +2,12 @@
 
 1) key data types
 
-    Vector
-        [R Example](https://github.com/cshuxteau/learnPythonAndR/blob/main/R_Data_Structure_List.R)
+    Vector / Tuple
+        [R Example](https://github.com/cshuxteau/learnPythonAndR/blob/main/R_Data_Structure_List.R)  | 
+        [Python Example](https://github.com/cshuxteau/learnPythonAndR/blob/main/Python_data_structure_Tuple.py)
     
     List
-        [R Example](https://github.com/cshuxteau/learnPythonAndR/blob/main/R_Data_Structure_List.R)
+        [R Example](https://github.com/cshuxteau/learnPythonAndR/blob/main/R_Data_Structure_List.R) | 
 
     Dictionary
 
